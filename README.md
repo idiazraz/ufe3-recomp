@@ -1,4 +1,7 @@
 # ufe3-recomp
+
+[![CI](https://github.com/idiazraz/ufe3-recomp/actions/workflows/tests.yml/badge.svg)](https://github.com/idiazraz/ufe3-recomp/actions/workflows/tests.yml) [![CodeQL](https://github.com/idiazraz/ufe3-recomp/actions/workflows/codeql.yml/badge.svg)](https://github.com/idiazraz/ufe3-recomp/actions/workflows/codeql.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/idiazraz/ufe3-recomp/badge)](https://scorecard.dev/viewer/?uri=github.com/idiazraz/ufe3-recomp) [![License](https://img.shields.io/github/license/idiazraz/ufe3-recomp)](LICENSE) [![Release](https://img.shields.io/github/v/release/idiazraz/ufe3-recomp?include_prereleases&sort=semver)](https://github.com/idiazraz/ufe3-recomp/releases)
+
 <img width="850" height="274" alt="6796f650a074ef60bd6d33a1b59054a0" src="https://github.com/user-attachments/assets/d5fd326c-700c-41d3-bcb2-88c7ee07a206" />
 
 A static recompilation of **Ultraman Fighting Evolution 3** (PlayStation 2, Banpresto/Metro, Japan 2004, `SLPS-25441`)
@@ -62,3 +65,11 @@ The patched runtime understands these environment variables:
 
 GPL-3.0, matching PS2Recomp. Ultraman and the game are trademarks and copyrights of their owners; this project is
 not affiliated with them.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Security
+
+Report vulnerabilities privately; see [SECURITY.md](SECURITY.md).

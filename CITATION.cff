@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "ufe3-recomp"
+abstract: "Static recompilation of Ultraman Fighting Evolution 3 (PS2, SLPS-25441) to native Linux, built on PS2Recomp"
+type: software
+authors:
+  - alias: idiazraz
+repository-code: "https://github.com/idiazraz/ufe3-recomp"
+license: GPL-3.0
